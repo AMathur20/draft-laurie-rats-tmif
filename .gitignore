@@ -1,0 +1,11 @@
+# 1. Ignore everything by default
+*
+
+# 2. Do not ignore directories (so Git can search them)
+!*/
+
+# 3. Do NOT ignore the .gitignore file itself
+!.gitignore
+
+# 4. Do NOT ignore Markdown files
+!*.md
