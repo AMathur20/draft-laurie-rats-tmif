@@ -1,11 +1,14 @@
 # 1. Ignore everything by default
 *
 
-# 2. Do not ignore directories (so Git can search them)
+# 2. Explicitly ignore the lib folder and all its contents
+lib/
+
+# 3. Do not ignore other directories (so Git can find your markdown files)
 !*/
 
-# 3. Do NOT ignore the .gitignore file itself
+# 4. Do NOT ignore the .gitignore file itself
 !.gitignore
 
-# 4. Do NOT ignore Markdown files
+# 5. Do NOT ignore Markdown files
 !*.md
