@@ -1,14 +1,11 @@
-# 1. Ignore everything by default
-*
-
-# 2. Explicitly ignore the lib folder and all its contents
+# 1. Ignore the lib directory and everything in it
 lib/
 
-# 3. Do not ignore other directories (so Git can find your markdown files)
-!*/
-
-# 4. Do NOT ignore the .gitignore file itself
-!.gitignore
-
-# 5. Do NOT ignore Markdown files
-!*.md
+# 2. If you want to strictly ignore all files in the root that aren't .md,
+# but allow standard build/temp files to be ignored, do this:
+# (Only ignores files in the root directory)
+/*
+!/.gitignore
+!/*.md
+!/README.md
+!/CONTRIBUTING.md
